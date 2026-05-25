@@ -85,7 +85,7 @@ Future scalability includes:
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/aeropath.git
+git clone https://github.com/Danitheking12/aeropath.git
 ```
 
 Install dependencies:
@@ -99,6 +99,16 @@ Run development server:
 ```bash
 npm run dev
 ```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Deploy on Vercel
+
+Connect the GitHub repo with **Root Directory** set to `.` (repository root). The Next.js app and physics engine live in the same project. After pushing, Vercel should auto-detect Next.js and deploy `/`.
 
 ---
 
