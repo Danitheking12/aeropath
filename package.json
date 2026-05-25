@@ -1,0 +1,14 @@
+{
+  "name": "aeropath",
+  "version": "0.1.0",
+  "description": "Modular projectile motion physics engine for AeroPath",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./physics": "./src/physics/index.js"
+  },
+  "sideEffects": false,
+  "keywords": ["physics", "projectile", "trajectory", "simulation"],
+  "license": "MIT"
+}
